@@ -1,0 +1,30 @@
+target/
+*.class
+
+.mvn/wrapper/maven-wrapper.jar
+
+### STS / Eclipse ###
+.metadata/
+.classpath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+
+### IntelliJ ###
+.idea/
+*.iml
+
+### VS Code ###
+.vscode/
+
+### Logs ###
+*.log
+
+### OS files ###
+.DS_Store
+Thumbs.db
+
+### Environment files ###
+.env
+application-local.properties
